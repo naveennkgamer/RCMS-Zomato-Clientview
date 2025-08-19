@@ -1,0 +1,332 @@
+.currenteventcont {
+    width: 100%;
+    padding-top: 30px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #B2B2B2;
+}
+
+.titlebox2 {
+    display: flex;
+    align-items: center;
+    gap: 35%;
+}
+
+.titlebox2 p {
+    font-size: 25px;
+    color: #3B2A68;
+    font-family: 'Poppins_700';
+}
+
+.eventdetails {
+    display: flex;
+    gap: 10%;
+    margin-top: 30px;
+}
+
+.lefteventdtls {
+    width: 100%;
+}
+
+.righteventdtls {
+    width: 80%;
+}
+
+.lefteventdtls p {
+    display: flex;
+    margin: 6px 0;
+    align-items: flex-start;
+}
+
+.righteventdtls p {
+    display: flex;
+    margin: 6px 0;
+    align-items: flex-start;
+}
+
+.label {
+    width: 200px;
+    flex-shrink: 0;
+    font-size: 16px;
+    color: #3B2A68;
+    padding-left: 0px;
+}
+
+.value {
+    flex: 1;
+    font-size: 16px;
+    color: #7C7C7C;
+    line-height: 1.3;
+}
+
+.initiatepickupfull {
+    display: flex;
+    flex-direction: column;
+    margin-top: 40px;
+    color: #12536D;
+
+}
+
+.initiatepickup {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.initiatepickupfull p,
+.initiatepickupfull span {
+    text-align: center;
+    font-family: 'Poppins_700';
+}
+
+.initiatepickupbuttonspan {
+    background: #E33D4A;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 5px;
+    font-family: 'Poppins_700';
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+
+/* form initiatepickup */
+.initiatepickupform {
+    margin-top: 40px;
+    padding-left: 60px;
+    padding-right: 30px;
+}
+
+.initiatepickupform p {
+    font-size: 16px;
+    font-family: 'Poppins_500';
+    color: #3B2A68;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.formfirstrow {
+    display: flex;
+    justify-content: space-between;
+}
+
+.formgrp {
+    display: flex;
+    align-items: center;
+}
+
+.formgrp input {
+    padding: 10px 5px;
+    width: 290px;
+    border: 1px solid #C4C4C4;
+    border-radius: 5px;
+}
+
+.formgrp label {
+    margin-right: 50px;
+    color: #3B2A68;
+    font-size: 16px;
+    font-family: 'Poppins_500';
+}
+
+
+
+.secondformgrp {
+    display: flex;
+    align-items: center;
+}
+
+.secondformgrp label {
+    margin-right: 5px;
+    color: #3B2A68;
+    font-size: 16px;
+    font-family: 'Poppins_500';
+}
+
+.secondformgrp input {
+    padding: 10px 3px;
+    border: 1px solid #C4C4C4;
+    border-radius: 5px;
+    width: 100%;
+}
+
+
+
+.thirdformgrp {
+    display: flex;
+    align-items: center;
+}
+
+.thirdformgrp label {
+    margin-right: 5px;
+    color: #3B2A68;
+    font-size: 16px;
+    font-family: 'Poppins_500';
+
+}
+
+
+
+.thirdformgrp input {
+    padding: 10px 3px;
+    border: 1px solid #C4C4C4;
+    border-radius: 5px;
+    width: 100%;
+}
+
+.moneycollected {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.firstclm {
+    display: flex;
+    flex-direction: column;
+    width: 21%;
+    align-items: flex-end;
+    gap: 20px;
+}
+
+.difference {
+    margin-top: 35px;
+}
+
+.difference label {
+    margin-right: 20px;
+    color: #3B2A68;
+    font-size: 16px;
+    font-family: 'Poppins_500';
+}
+
+.difference input {
+    padding: 10px 3px;
+    width: 300px;
+    color: red;
+    background: #EEEEEE;
+    border: none;
+    border-radius: 5px;
+}
+
+.submitbutton {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.submitbutton span {
+    background: #E33D4A;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.initiatepickupform-wrapper {
+    overflow-x: auto;
+    /* Enables horizontal scrolling */
+    width: 100%;
+}
+
+.initiatepickupform {
+    min-width: 700px;
+    /* Forces content to overflow horizontally on small screens */
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    background: #f8f8f8;
+    border-radius: 10px;
+}
+
+/* darkmode */
+body.dark-mode .initiatepickupform {
+    background: #0606069c;
+    color: #f2f2f2;
+}
+
+body.dark-mode .initiatepickupform input {
+    background: #3a3a4a;
+    color: white;
+    border: 1px solid #555;
+}
+
+body.dark-mode .formgrp label,
+body.dark-mode .secondformgrp label,
+body.dark-mode .thirdformgrp label,
+body.dark-mode .initiatepickupform p,
+body.dark-mode .difference label {
+    color: #1187d5;
+
+}
+
+
+body.dark-mode .difference input {
+    color: red;
+}
+
+
+
+
+@media screen and (max-width: 1200px) {
+
+    .thirdformgrp,
+    .secondformgrp {
+        display: flex;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .formgrp label {
+        margin-right: 0px;
+    }
+}
+
+@media screen and (max-width: 950px) {
+    .eventdetails {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .formfirstrow {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+@media screen and (max-width: 450px) {
+    .titlebox2 {
+        gap: 50px;
+    }
+
+    .eventdetails {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .lefteventdtls {
+        width: 100%;
+    }
+
+    .formfirstrow {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .formgrp {
+        gap: 5px;
+    }
+
+    .initiatepickupform {
+        margin-top: 40px;
+        padding-left: 20px;
+        padding-right: 10px;
+    }
+
+    .secondformgrp input,
+    .thirdformgrp input {
+        width: 100%;
+    }
+}

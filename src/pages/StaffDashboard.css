@@ -1,0 +1,24 @@
+.ActiveEvent {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.ActiveEvent p {
+    color: #3B2A68;
+    font-size: 20px;
+    font-family: 'Poppins_500';
+}
+
+.activeeventtable {
+    padding-left: 50px;
+    padding-top: 30px
+}
+
+@media screen and (max-width: 450px) {
+    .activeeventtable {
+        padding-left: 10px;
+        padding-right: 10px;
+
+    }
+
+}

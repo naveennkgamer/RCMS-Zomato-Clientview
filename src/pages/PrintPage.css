@@ -1,0 +1,206 @@
+.printpagecontainer {
+    width: 100%;
+    padding-top: 30px;
+    padding-left: 30px;
+    padding-right: 30px;
+    border-bottom: 1px solid #B2B2B2;
+}
+
+.titlebox {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 15px;
+    border-bottom: 1px dashed;
+}
+
+.leftarrow {
+    background-color: #3B2A68;
+    width: 45px;
+    height: 45px;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.complogoname {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.logocompany {
+    width: 50px;
+    height: 45px;
+}
+
+.complogoname p {
+    font-size: 25px;
+    color: #3B2A68;
+    font-family: 'Poppins_700';
+}
+
+.printbutton {
+    display: flex;
+    background: #E33D4A;
+    padding: 13px 18px;
+    gap: 10px;
+    border-radius: 5px;
+}
+
+.printbutton span {
+    font-family: 'Poppins_600';
+    font-size: 14px;
+    color: white;
+}
+
+.pickupdetails {
+    display: flex;
+    margin-top: 30px;
+    justify-content: space-between;
+    padding-bottom: 45px;
+    border-bottom: 1px dashed;
+}
+
+.pickupdetailstext {
+    display: flex;
+    width: 35%;
+    justify-content: space-between
+}
+
+.pickupdetailstitle {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.pickupdetailstitle p {
+    color: #3B2A68;
+    font-size: 16px;
+    font-family: 'Poppins_500';
+    display: flex;
+    gap: 60px;
+}
+
+.pickupdetailstitle p span {
+    margin-left: auto;
+    /* pushes span to the end of the line */
+    text-align: left;
+    min-width: 200px;
+    /* optional, makes them line up better */
+}
+
+.pickupdetailstitle span {
+    color: #7C7C7C;
+    font-size: 16px;
+    font-family: 'Poppins_500';
+}
+
+.qrcodebox {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.qrcodeboximg {
+    width: 241px;
+    height: 241px;
+}
+
+.qrcodebox p {
+    font-size: 16px;
+    font-family: 'Poppins_500';
+    color: #3B2A68;
+}
+
+.qrcodebox span {
+    font-size: 16px;
+    font-family: 'Poppins_500';
+    color: #FF0000;
+}
+
+.Denomination {
+    margin-top: 20px;
+}
+
+.Denomination p {
+    font-size: 16px;
+    font-family: 'Poppins_600';
+    color: #3B2A68;
+    text-align: center;
+}
+
+.amountcollectedtitle {
+    display: flex;
+    margin-top: 15px;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.amountcollectedtitle p {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 10px;
+
+}
+
+.amountcollectedtitle span {
+    color: #7C7C7C;
+}
+
+.scannerinstruction p {
+    color: #3B2A68;
+    font-size: 16px;
+    font-family: 'Poppins_600';
+    padding-left: 30px;
+    padding-top: 20px;
+    margin-bottom: 30px;
+}
+
+@media print {
+
+    .menubar,
+    .addressbar,
+    .printbutton,
+    .leftarrow {
+        display: none !important;
+    }
+
+    body {
+        background-color: white !important;
+        color: black !important;
+    }
+}
+
+@media screen and (max-width: 450px) {
+    .complogoname p {
+        display: none;
+    }
+
+    .pickupdetailstitle {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .pickupdetails {
+        gap: 10px;
+    }
+
+    .pickupdetailstitle p {
+        gap: 0px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .qrcodeboximg {
+        width: 200px;
+        height: 200px;
+    }
+
+    .pickupdetailstext {
+        width: 45%;
+    }
+
+}

@@ -1,0 +1,283 @@
+@font-face {
+    font-family: 'Poppins_400';
+    src: url('../assets/fonts/Poppins/Poppins-Regular.ttf') format('truetype');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Poppins_500';
+    src: url('../assets/fonts/Poppins/Poppins-Medium.ttf') format('truetype');
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: 'Poppins_700';
+    src: url('../assets/fonts/Poppins/Poppins-Bold.ttf') format('truetype');
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: 'Poppins_600';
+    src: url('../assets/fonts/Poppins/Poppins-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: 'Poppins_800';
+    src: url('../assets/fonts/Poppins/Poppins-ExtraBold.ttf') format('truetype');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Poppins_900';
+    src: url('../assets/fonts/Poppins/Poppins-Black.ttf') format('truetype');
+    font-weight: 400;
+}
+
+
+.initialreqcontent {
+    margin-top: 15px;
+    color: #12536D;
+    font-family: "Poppins_700";
+    font-size: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 10px;
+}
+
+body.dark-mode .initialreqcontent {
+    color: #89B9E3;
+}
+
+body.dark-mode input[type="date"] {
+    background-color: #ffff;
+    color: #2c2c2c;
+    border: 1px solid #ccc;
+}
+
+/* .selectfile {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px
+} */
+
+.subbutton {
+    background: #E33D4A;
+    padding: 3px 30px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.submit {
+    font-family: 'Poppins_700';
+    color: white;
+}
+
+
+
+.selectfilemove {
+    font-size: 12px;
+    border: 1px solid #c7c2c27a;
+    padding-left: 15px;
+    padding-right: 160px;
+    background: white;
+    padding-top: 7px;
+    padding-bottom: 5px;
+    color: gray;
+    width: 260px;
+}
+
+.selectfile {
+    display: flex;
+    PADDING-left: 33%;
+    margin-top: 20px;
+    gap: 10px;
+}
+
+.file-input {
+    /* position: relative; */
+    opacity: 0;
+    /* width: 150px; */
+    height: 40px;
+    z-index: 2;
+    cursor: pointer;
+    width: 258px;
+}
+
+.selectfilemove {
+    /* position: relative; */
+    background-color: #f0f0f0;
+    /* Or any styled look */
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 1;
+    white-space: nowrap;
+    pointer-events: none;
+    margin-left: -270px;
+    /* Prevent this div from blocking file input */
+}
+
+.fileicon {
+    width: 15px;
+    height: 15px;
+    margin-left: 150px;
+}
+
+
+.containerinitial {
+    padding-left: 70px;
+    padding-top: 40px;
+}
+
+.Validating {
+    font-family: 'Poppins_500';
+    color: #E33D4A;
+    font-size: 14px;
+}
+
+.note {
+    padding-top: 50px;
+    font-size: 14px;
+    display: flex;
+    gap: 30px;
+}
+
+.noteslist {
+    /* padding-left: 20px; */
+    padding-top: 15px;
+    font-size: 14px;
+}
+
+.reqstats {
+    font-family: 'Poppins_600';
+    font-size: 20px;
+    color: #3B2A68;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.downloadsample {
+    cursor: pointer;
+}
+
+body.dark-mode .reqstats {
+    color: white;
+}
+
+
+
+@media screen and (max-width: 1010px) {
+    .selectfile {
+        PADDING-left: 25%
+    }
+}
+
+/* Ensure table content is scrollable on small screens */
+@media screen and (max-width: 950px) {
+    .Transactionsdtls {
+        overflow-x: auto;
+        width: 100%;
+        padding: 10px;
+        box-sizing: border-box;
+        margin-left: 0px;
+        margin-right: 0px;
+    }
+
+    .table-header {
+        flex-direction: column;
+        /* align-items: flex-start; */
+        gap: 10px;
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+
+    .tabletitle {
+        padding-left: 0;
+        font-size: 18px;
+        text-align: left;
+    }
+
+    .label {
+        padding-left: 0;
+    }
+
+
+
+    .filter-button {
+        justify-content: flex-start;
+    }
+
+    .exportbutton {
+        width: 100%;
+        text-align: center;
+    }
+
+
+
+}
+
+@media screen and (max-width: 750px) {
+    .selectfile {
+        PADDING-left: 20%
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .selectfile {
+        PADDING-left: 15%
+    }
+}
+
+@media screen and (max-width: 550px) {
+    .selectfile {
+        PADDING-left: 10%
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .selectfile {
+        PADDING-left: 5%
+    }
+}
+
+@media screen and (max-width: 450px) {
+    .Transactionsdtls {
+        margin-left: 0px;
+        margin-right: 0px;
+    }
+
+    .containerinitial {
+        padding-right: 10px;
+
+    }
+
+    .subbutton {
+        padding: 3px 10px;
+
+    }
+
+    .tabledata {
+        margin-right: 0px;
+    }
+
+    .Transactionsdtls {
+        padding: 0px;
+    }
+
+    .containerinitial {
+        padding-left: 15px;
+    }
+
+
+
+    .note {
+
+        display: flex;
+        gap: 10px;
+        flex-direction: column;
+    }
+}
